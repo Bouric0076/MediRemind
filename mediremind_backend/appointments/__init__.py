@@ -1,3 +1,0 @@
-"""
-Appointments app for MediRemind.
-"""
